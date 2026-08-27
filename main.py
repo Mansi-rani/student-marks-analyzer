@@ -1,4 +1,4 @@
-name = input("Enter student full name: ")
+name = input("Enter student name: ")
 subjects = ["Python", "Database", "Maths", "English", "Computer" ]
 marks = []
 for subject in subjects:
