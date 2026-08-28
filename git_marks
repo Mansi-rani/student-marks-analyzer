@@ -1,0 +1,2 @@
+Marks=int(input('Enter total marks:'))
+print('Total Marks=',marks)
